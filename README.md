@@ -1,71 +1,91 @@
-# log README
+# Logs Manager 🚀
 
-This is the README for your extension "log". After writing up a brief description, we recommend including the following sections.
+A VS Code extension to track your coding activity in real time.
 
-## Features
+It monitors:
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+✅ Lines added  
+✅ Lines deleted  
+✅ Lines edited  
 
-For example if there is an image subfolder under your extension project workspace:
+and shows live stats directly in the VS Code status bar.
 
-\!\[feature X\]\(images/feature-x.png\)
-
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
-
-## Requirements
-
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
-
-## Extension Settings
-
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
-
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
-
-## Known Issues
-
-Calling out known issues can help limit users opening duplicate issues against your extension.
-
-## Release Notes
-
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+Perfect for productivity tracking and understanding your coding habits.
 
 ---
 
-## Following extension guidelines
+## ✨ Features
 
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
+- 📊 Real-time line change tracking  
+- ➕ Count added lines  
+- ➖ Count deleted lines  
+- ✏ Count edited lines  
+- 📍 Live status bar display  
+- ⚡ Lightweight and fast (esbuild bundled)  
 
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
+---
 
-## Working with Markdown
+## 📸 How it works
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+As you write code, the extension automatically updates counters like:
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
 
-## For more information
+No setup required — just install and start coding!
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+---
 
-**Enjoy!**
+## 📦 Installation
+
+Once published:
+
+1. Open VS Code
+2. Go to Extensions (`Ctrl + Shift + X`)
+3. Search:
+4. Click Install
+
+---
+
+## ▶ Usage
+
+Just open any file and start editing.
+
+The stats will appear automatically in the status bar.
+
+---
+
+## ⚙️ Commands
+
+(Current version focuses on automatic tracking)
+
+More features coming soon 🚧
+
+---
+
+## 🛠 Planned Features (Coming Soon)
+
+- 📅 Daily / weekly statistics  
+- 📊 Graph dashboard  
+- 💾 Export to CSV/Excel  
+- 🌐 Built-in API tester panel  
+- ⚙️ Settings customization  
+
+---
+
+## 🐞 Issues & Feedback
+
+If you find a bug or have a feature request, feel free to open an issue.
+
+---
+
+## 👨‍💻 Author
+
+**Avinash Maurya**
+
+---
+
+## ⭐ Support
+
+If you like this extension, consider leaving a ⭐ on the marketplace!
+
+Happy Coding 💻🔥
+
